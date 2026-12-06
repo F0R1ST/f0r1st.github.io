@@ -92,6 +92,14 @@ footer {
   color: var(--muted);
 }
 
+.affiliation { margin: .75rem 0 0; }
+h1 span { display: inline-block; font-size: .64em; }
+article + article { margin-top: 1.6rem; }
+h3 { margin: .3rem 0; font-size: 1.2rem; line-height: 1.35; }
+article video { display: block; width: min(100%, 17rem); aspect-ratio: 9 / 16; margin-top: .85rem; background: var(--ink); }
+article .caption, article .links { margin-top: .45rem; font-size: .95rem; }
+article .caption { color: var(--muted); }
+
 a {
   color: var(--accent-dark);
   font-weight: 700;
