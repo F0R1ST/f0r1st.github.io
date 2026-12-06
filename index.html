@@ -20,9 +20,9 @@
 
     <div class="page-shell">
       <header class="intro">
-        <p class="eyebrow">Academic Profile</p>
         <h1>Xulin Gao <span lang="zh-CN">（高旭林）</span></h1>
         <p class="affiliation">Undergraduate in Robotics Engineering, Huazhong University of Science and Technology</p>
+        <p class="profile-links"><a href="mailto:u202411880@hust.edu.cn">u202411880@hust.edu.cn</a> · <a href="https://github.com/F0R1ST">GitHub · F0R1ST</a></p>
       </header>
 
       <main id="main-content">
@@ -31,16 +31,23 @@
           <p>I am interested in robot learning from demonstrations and in evaluating when video-language models should offer assistance. I also study how structural simulation can guide edits to CAD programs.</p>
         </section>
 
+        <section aria-labelledby="research-heading">
+          <h2 id="research-heading">Research</h2>
+          <article>
+            <h3>Simulation-guided CAD program editing</h3>
+            <p>I paired original CAD programs with candidate edits, checked assembly interfaces in the exported STEP geometry, and recomputed displacements under the same loads and supports. I plan to compare edits generated from the program and design instruction alone with edits conditioned on a simulation report or on tokens encoding the displacement field.</p>
+          </article>
+          <article>
+            <h3>When should a video-language assistant speak?</h3>
+            <p>I annotated events and acceptable response windows in first-person video, wrote evaluation code to align model responses with events, and analyzed missed events and late responses in visual assistance for blind and low-vision users.</p>
+          </article>
+        </section>
+
         <section aria-labelledby="robotics-heading">
           <h2 id="robotics-heading">Robotics Projects</h2>
           <article id="so101">
             <h3>Learning to grasp with SO-101</h3>
-            <p>I built a teleoperation setup to teach a SO-101 arm to grasp and lift a blue knitted roll. I collected 50 single-camera demonstrations and 30 dual-camera demonstrations at 30 Hz. I trained an ACT policy in LeRobot and deployed it on the arm with both camera views and live joint feedback.</p>
-            <video controls playsinline preload="none" poster="media/so101-preview.jpg" aria-label="SO-101 grasp trial filmed from above">
-              <source src="media/so101-grasp.mp4" type="video/mp4">
-              <a href="media/so101-grasp.mp4">Watch the grasp trial</a>
-            </video>
-            <p class="caption">Hardware trial, 29 seconds. The gripper approaches the roll, backs away, then grasps, moves and releases it. The arm completed the grasp in 6 of 10 trials.</p>
+            <p>I built a teleoperation setup and collected 50 single-camera and 30 dual-camera demonstrations at 30 Hz. Using LeRobot, I trained an ACT policy to grasp a blue knitted roll from two camera views and joint feedback. The arm successfully grasped the roll in 6 of 10 hardware trials.</p>
             <p class="links"><a href="https://huggingface.co/datasets/F0R1ST/so101_grasp_dual_cam_asym_v4">Dual-camera demonstrations</a> · <a href="https://huggingface.co/F0R1ST/act_so101_grasp_final">ACT checkpoint</a> · <a href="https://github.com/F0R1ST/so101-act-grasp">GitHub (private)</a></p>
           </article>
           <article id="landerpi">
@@ -53,26 +60,6 @@
             <p>I trained a dual-head SegFormer-B3 to segment mowable areas, snow and fallen leaves, deployed the model for demonstration, and provided a ROS 2 interface for publishing segmentation masks.</p>
             <p class="links"><a href="https://github.com/F0R1ST/challenge-cup-agri-vision">GitHub (private)</a></p>
           </article>
-        </section>
-
-        <section aria-labelledby="research-heading">
-          <h2 id="research-heading">Research</h2>
-          <article>
-            <h3>Simulation-guided CAD program editing</h3>
-            <p>I paired original CAD programs with candidate edits, checked assembly interfaces in the exported STEP geometry, and recomputed displacements under the same loads and supports. <em>Planned:</em> compare edits generated from the program and design instruction alone with edits conditioned on a simulation report or on tokens encoding the displacement field.</p>
-          </article>
-          <article>
-            <h3>When should a video-language assistant speak?</h3>
-            <p>I annotated events and acceptable response windows in first-person video, wrote evaluation code to align model responses with events, and analyzed missed events and late responses in visual assistance for blind and low-vision users.</p>
-          </article>
-        </section>
-
-        <section aria-labelledby="contact-heading">
-          <h2 id="contact-heading">Contact</h2>
-          <p>
-            <a href="mailto:u202411880@hust.edu.cn">u202411880@hust.edu.cn</a> ·
-            <a href="https://github.com/F0R1ST">GitHub · F0R1ST</a>
-          </p>
         </section>
       </main>
 
